@@ -61,7 +61,7 @@
     "@anthropic-ai/sdk": "^0.98.0",
     "@fastify/cors": "^11.2.0",
     "@fastify/multipart": "^10.0.0",
-    "@fastify/otel": "^0.18.1",
+    "@fastify/otel": "^1.0.3",
     "@fastify/swagger": "^9.7.0",
     "@fastify/websocket": "^11.2.0",
     "@modelcontextprotocol/sdk": "^1.29.0",
