@@ -21,7 +21,7 @@
     "test:e2e": "wdio run wdio.conf.ts"
   },
   "dependencies": {
-    "@apmplus/web": "^2.10.1",
+    "@apmplus/web": "^2.10.3",
     "@dnd-kit/core": "^6.3.1",
     "@dnd-kit/sortable": "^10.0.0",
     "@dnd-kit/utilities": "^3.2.2",
