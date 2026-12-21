@@ -97,7 +97,7 @@
     "pino": "^10.3.1",
     "qrcode": "^1.5.4",
     "shell-quote": "^1.8.3",
-    "socket.io": "^4.8.3",
+    "socket.io": "^4.8.4",
     "socket.io-client": "^4.8.3",
     "undici": "^7.22.0",
     "ws": "^8.20.1",
